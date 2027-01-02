@@ -96,7 +96,7 @@ button{font:inherit;cursor:pointer}
 .site-nav{display:flex;gap:4px;margin-left:auto}
 .site-nav a{
   position:relative;color:var(--ink);font-size:14.5px;letter-spacing:.05em;
-  padding:8px 13px;border-radius:6px;transition:color .2s,background .2s;
+  padding:8px 9px;border-radius:6px;transition:color .2s,background .2s;white-space:nowrap;flex:0 0 auto;
 }
 .site-nav a::after{
   content:"";position:absolute;left:13px;right:13px;bottom:3px;height:2px;
@@ -1103,3 +1103,9 @@ main{padding-top:0}
 /* ---- 核验记录与寄语 ---- */
 .yh-quote{border-left-color:var(--yh-red)}
 .fine{color:#8a8a8a;font-size:12.5px}
+
+/* nav-fit: 10 栏目在单行内排布，避免被 header 高度裁切 */
+.site-header{overflow:visible}
+.site-nav{flex-wrap:nowrap;align-items:stretch;gap:2px}
+.site-nav a{display:inline-flex;align-items:center;line-height:1.25;height:78px;padding:0 10px;white-space:nowrap;flex:0 0 auto}
+@media (max-width:1180px){.site-nav a{font-size:13.5px;padding:0 7px}}
